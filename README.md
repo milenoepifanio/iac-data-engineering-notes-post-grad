@@ -57,11 +57,3 @@ docker run --rm -it nome-imagem
 
 - Abra uma issue para sugerir melhorias ou corrigir instruções.
 - Envie PRs com pequenos ajustes de documentação ou exemplos de variáveis/outputs.
-
-**Contato**
-
-- Autor/Responsável: mantenha contato no repositório (issues/PRs).
-
----
-Arquivo atualizado automaticamente com base na estrutura do repositório.
-
